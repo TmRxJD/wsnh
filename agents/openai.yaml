@@ -1,0 +1,4 @@
+interface:
+  display_name: "WSNH"
+  short_description: "Resolve uncertainty and reuse before implementing"
+  default_prompt: "Use $wsnh to scope this change, check assumptions and reuse, and choose measurable validation before editing."
