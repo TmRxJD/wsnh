@@ -1,4 +1,4 @@
-# WSNH
+# WSNH — Work Smarter, Not Harder
 
 A retry ignores the timeout.
 
